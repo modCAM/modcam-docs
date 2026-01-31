@@ -1,0 +1,5 @@
+# Required Python packages
+sphinx
+sphinx-book-theme
+sphinx-copybutton
+sphinx-design
