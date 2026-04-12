@@ -19,6 +19,12 @@ extensions = ["sphinx_copybutton", "sphinx_design", "sphinx.ext.intersphinx"]
 templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
+intersphinx_mapping = {
+    "modcam-cpp": ("https://modcam-docs.readthedocs.io/projects/modcam-cpp/", None),
+    "modcam-py": ("https://modcam-docs.readthedocs.io/projects/modcam-python/", None),
+}
+intersphinx_disabled_reftypes = ["*"]
+
 
 # -- Options for HTML output ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
